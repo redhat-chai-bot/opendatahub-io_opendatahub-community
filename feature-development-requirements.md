@@ -49,7 +49,7 @@ Components in ODH and RHOAI must meet the governance requirements for their matu
 
 ### Component Integration Lifecycle
 
-Dev Preview (DP) is a standalone offering. Components can enter Tech Preview without a prior Dev Preview release.
+Dev Preview (DP) is a standalone offering. While a feature remains in Dev Preview, its components must stay out of both the ODH and RHOAI operators. Components can enter Tech Preview without a prior Dev Preview release.
 
 GA releases must exclude features while they are classified as Dev Preview. To onboard a feature for a GA release, complete the Tech Preview requirements and use the GA onboarding epic.
 
@@ -70,7 +70,7 @@ GA releases must exclude features while they are classified as Dev Preview. To o
 
 ## Component Onboarding Process
 
-To onboard a new component into the ODH/RHOAI platform operator, follow the structured process using the appropriate Jira template based on your target maturity level.
+Use the Jira template for your target maturity level to track a standalone Dev Preview offering or to onboard a component into the ODH/RHOAI platform operator at Tech Preview or GA.
 
 ### Step 1: Select Your Maturity Level
 
@@ -83,24 +83,22 @@ Choose the target maturity level for your component:
 ### Step 2: Clone the Appropriate Jira Template and Follow Workflow Steps
 
 #### For Dev Preview Components
-**Clone [RHAI-49450](https://redhat.atlassian.net/browse/RHAI-49450)** to onboard a new component into ODH/RHOAI platform operator as Dev Preview
+**Clone [RHAI-49450](https://redhat.atlassian.net/browse/RHAI-49450)** to track a standalone Dev Preview offering.
 
 **Process:**
 1. Navigate to [RHAI-49450](https://redhat.atlassian.net/browse/RHAI-49450)
 2. Use "RHOAIENG: Clone Epic & child issues" to create your component-specific epic
 3. Update the component name in the cloned epic title
-4. Complete the following workflow steps (from template child issues):
+4. Complete the Dev Preview workflow steps below.
 
 **Dev Preview Workflow Steps:**
 1. **Repository added to ODH/RHOAI** - Add repository to ODH/RHOAI organization using the [repository request form](https://docs.google.com/forms/d/e/1FAIpQLSdw9JBPdjhuBfaYzk5_IB_Nqw1KU1MEtZroLcuaPFmPp5cmNg/viewform)
-2. **Integration with ODH operator** (2 week notice!) - Follow [component integration steps](https://github.com/opendatahub-io/opendatahub-operator/blob/incubation/components/README.md)
-3. **Integration with RHOAI operator** (2 week notice!) - Follow [RHOAI build integration](https://issues.redhat.com/browse/RHOAIENG-17225) instructions
-4. **Onboard to RHOAI Build** (2 week notice!) - Complete build integration following [RHOAIENG-17225](https://issues.redhat.com/browse/RHOAIENG-17225)
-5. **Follow component integration steps** - Complete [component integration documentation](https://github.com/opendatahub-io/opendatahub-operator/blob/main/docs/COMPONENT_INTEGRATION.md)
-6. **Installation, usage, contact information** - Document installation/usage instructions and provide team contact information
-7. **Multi-Architecture Support** (Optional) - Support for ODH/RHOAI architectures (consult [supported configurations](https://access.redhat.com/articles/rhoai-supported-configs))
-8. **Designed for FIPS** - Meet [Designed for FIPS requirements](https://spaces.redhat.com/display/RHODS/Dev+Preview+and+FIPS+and+Disconnected) or obtain exception
-9. **Add component to Jira** - Contact Rick Dixon to have component added to Jira tracking
+2. **Installation, usage, contact information** - Document installation/usage instructions and provide team contact information
+3. **Multi-Architecture Support** (Optional) - Support for ODH/RHOAI architectures (consult [supported configurations](https://access.redhat.com/articles/rhoai-supported-configs))
+4. **Designed for FIPS** - Meet [Designed for FIPS requirements](https://spaces.redhat.com/display/RHODS/Dev+Preview+and+FIPS+and+Disconnected) or obtain exception
+5. **Add component to Jira** - Contact Rick Dixon to have component added to Jira tracking
+
+**Pending confirmation** — Does RHOAI build integration apply at Dev Preview? [RHOAIENG-17225](https://issues.redhat.com/browse/RHOAIENG-17225)
 
 #### For Tech Preview Components  
 **Clone [RHAI-49481](https://redhat.atlassian.net/browse/RHAI-49481)** to onboard a new component into ODH/RHOAI platform operator as Tech Preview
@@ -219,11 +217,11 @@ An ODH feature must meet the requirements below. It's recommended to initiate th
 
 ## Dev Preview Features
 
-Dev Preview is a standalone offering that follows [Red Hat's Dev Preview](https://access.redhat.com/support/offerings/devpreview) guidelines.
+Dev Preview is a standalone offering that follows [Red Hat's Dev Preview](https://access.redhat.com/support/offerings/devpreview) guidelines. While a feature remains in Dev Preview, its components must stay out of both the ODH and RHOAI operators.
 
 <h3 id="prerequisites-dev-preview">Prerequisites</h3>
 - **Approved RFE** by the Architect Council with associated STRAT document (title must include "Dev Preview")
-- **Jira Template**: Use [RHAI-49450](https://redhat.atlassian.net/browse/RHAI-49450)
+- **Jira Template** - Use [RHAI-49450](https://redhat.atlassian.net/browse/RHAI-49450) to track a standalone Dev Preview offering.
 
 <h3 id="repository-and-documentation-dev-preview">Repository and Documentation</h3>
 - **Repository Location** - Should ideally be part of the ODH organization
@@ -234,6 +232,8 @@ Dev Preview is a standalone offering that follows [Red Hat's Dev Preview](https:
 <h3 id="technical-requirements-dev-preview">Technical Requirements</h3>
 - **Multi-Architecture Support** *(Optional)* - Support for ODH/RHOAI architectures preferred but not required
 - **FIPS Exception** - Obtain ["Designed for FIPS" exception](https://spaces.redhat.com/display/RHODS/Dev+Preview+and+FIPS+and+Disconnected) if requirements cannot be met
+
+See the [Dev Preview workflow](#for-dev-preview-components) for the pending confirmation on RHOAI build integration.
 
 ### Future Considerations
 - **API Design** - TODO: [Define APIs and implementation approach for seamless v1 integration](https://issues.redhat.com/browse/RHOAIENG-26470)
@@ -304,7 +304,7 @@ Components may become obsolete or deprecated due to technology evolution, securi
    - **Dev Preview**: For a standalone Dev Preview offering, clone [RHAI-49450](https://redhat.atlassian.net/browse/RHAI-49450)
    - **Tech Preview**: Clone [RHAI-49481](https://redhat.atlassian.net/browse/RHAI-49481)
    - **General Availability**: After completing Tech Preview requirements, clone [RHAI-49520](https://redhat.atlassian.net/browse/RHAI-49520)
-4. **Follow Template Steps**: Complete all child issues in your cloned epic
+4. **Follow Template Steps**: Complete the child issues for the workflow steps listed for your target maturity level
 5. **Meet Technical Requirements**: Ensure your component meets all requirements for your target maturity level
 
 ### For Existing Components
