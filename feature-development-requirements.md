@@ -59,7 +59,7 @@ GA releases must exclude features while they are classified as Dev Preview. To o
 
 | Feature Level | Repository Location | Support Model | Release Process | Integration Requirements | Jira Template |
 |---------------|-------------------|---------------|-----------------|-----------------------------------------------------------------------------|---------------|
-| **Dev Preview** | ODH/RHOAI organization encouraged (optional) | Unsupported/Experimental | Fast release in RHOAI only | Must meet [Dev Preview standards](#dev-preview-features) | [RHAI-49450](https://redhat.atlassian.net/browse/RHAI-49450) |
+| **Dev Preview** | ODH/RHOAI organization encouraged (optional) | Unsupported/Experimental | Standalone offering; not included in either operator. | Must meet [Dev Preview standards](#dev-preview-features) | [RHAI-49450](https://redhat.atlassian.net/browse/RHAI-49450) |
 | **Tech Preview** | [opendatahub-io](https://github.com/opendatahub-io) | Limited Community Support | Fast release in RHOAI only | Must meet [Tech Preview standards](#tech-preview-features) | [RHAI-49481](https://redhat.atlassian.net/browse/RHAI-49481) |
 | **RHOAI Features (GA)** | [red-hat-data-services](https://github.com/red-hat-data-services) | Full Red Hat Support | Released as part of RHOAI | Must complete Tech Preview + [RHOAI integration standards](#rhoai-features-tech-preview-or-ga) | [RHAI-49520](https://redhat.atlassian.net/browse/RHAI-49520) |
 | **ODH Features** | [opendatahub-io](https://github.com/opendatahub-io) | Limited Community Support | Released as part of ODH | Must meet [ODH integration standards](#odh-features) | N/A |
@@ -97,7 +97,6 @@ Choose the target maturity level for your component:
 2. **Installation, usage, contact information** - Document installation/usage instructions and provide team contact information
 3. **Multi-Architecture Support** (Optional) - Support for ODH/RHOAI architectures (consult [supported configurations](https://access.redhat.com/articles/rhoai-supported-configs))
 4. **Designed for FIPS** - Meet Designed for FIPS requirements or obtain an exception. **Public reference for the exception process pending maintainer confirmation.**
-5. **Add component to Jira** - Complete the applicable child issue to add the component to Jira tracking.
 
 **Pending confirmation** — Do RHOAI Konflux onboarding and build integration apply at Dev Preview?
 
