@@ -96,7 +96,7 @@ Choose the target maturity level for your component:
 1. **Repository placement (optional)** - Hosting the repository in an ODH or RHOAI organization is encouraged ([RHAI-49452](https://redhat.atlassian.net/browse/RHAI-49452)).
 2. **Installation, usage, contact information** - Document installation/usage instructions and provide team contact information
 3. **Multi-Architecture Support** (Optional) - Support for ODH/RHOAI architectures (consult [supported configurations](https://access.redhat.com/articles/rhoai-supported-configs))
-4. **Designed for FIPS** - Meet Designed for FIPS requirements or obtain an exception. **Public reference pending.**
+4. **Designed for FIPS** - Meet Designed for FIPS requirements or obtain an exception. **Public reference for the exception process pending maintainer confirmation.**
 5. **Add component to Jira** - Complete the applicable child issue to add the component to Jira tracking.
 
 **Pending confirmation** — Do RHOAI Konflux onboarding and build integration apply at Dev Preview?
@@ -115,13 +115,13 @@ Choose the target maturity level for your component:
 2. **Integration with ODH operator** (2 week notice!) - If still needed, complete the ODH integration task ([RHAI-49489](https://redhat.atlassian.net/browse/RHAI-49489)) using the [ODH operator component integration guide](https://github.com/opendatahub-io/opendatahub-operator/blob/main/docs/COMPONENT_INTEGRATION.md).
 3. **Repository added to ODH/RHOAI** - If not already completed, add repository to organizations
 4. **Create component in Jira** - Complete the applicable child issue to add the component to Jira tracking.
-5. **Test with disconnected environment** - Validate functionality in air-gapped environments using the [Red Hat OpenShift AI Self-Managed 3.4 disconnected installation and uninstallation guide](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.4/pdf/installing_and_uninstalling_openshift_ai_self-managed_in_a_disconnected_environment/Red_Hat_OpenShift_AI_Self-Managed-3.4-Installing_and_uninstalling_OpenShift_AI_Self-Managed_in_a_disconnected_environment-en-US.pdf).
+5. **Test with disconnected environment** - Validate functionality in air-gapped environments using the [Red Hat OpenShift AI Self-Managed 3.4 disconnected installation and uninstallation guide](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.4/pdf/installing_and_uninstalling_openshift_ai_self-managed_in_a_disconnected_environment/Red_Hat_OpenShift_AI_Self-Managed-3.4-Installing_and_uninstalling_OpenShift_AI_Self-Managed_in_a_disconnected_environment-en-US.pdf). **Public reference for the test-cluster creation and cleanup procedure pending maintainer confirmation.**
 6. **Multi-Architecture Support** - Support all RHOAI architectures including x86, Power, Z, and aarch64 (RHOAI 2.25+)
 7. **RHOAI ONLY: AI Platform Core Components (AIPCC) Integration** - Use AIPCC tool packages where applicable (see [AIPCC documentation](https://docs.google.com/document/d/1g5aiGwLcgijs7Klpugj5LiKpVf0gxweUDLPPB-BrU1k/edit))
 8. **Testing requirements** - Complete comprehensive testing including unit, functional, integration, regression, and end-to-end tests
 9. **Security requirements** - Complete security architecture review, add repository to Snyk scanning, and meet CVE SLA requirements
 10. **MUST meet designed for FIPS** - Meet [FIPS enablement requirements](https://spaces.redhat.com/display/RHODS/FIPS+Enablement+for+RHOAI+Images) or obtain business unit approval and exception
-11. **Feature documented in architecture diagrams** - Add the component to the architecture diagrams in the [ODH operator design document](https://github.com/opendatahub-io/opendatahub-operator/blob/main/docs/DESIGN.md).
+11. **Feature documented in architecture diagrams** - Add the component to the feature architecture diagrams. **Official feature architecture-diagram destination pending maintainer confirmation.**
 12. **Ensure work with supported lifecycles** - Verify compatibility with [RHOAI support lifecycle](https://access.redhat.com/support/policy/updates/rhoai-sm/lifecycle)
 13. **Add source repo(s) to Snyk** - Enable Snyk scanning for security vulnerability detection
 14. **Add component data to product-definitions** - Add component mappings for vulnerability tracking
@@ -215,7 +215,7 @@ An ODH feature must meet the requirements below. It's recommended to initiate th
 
 ### Development Requirements
 - **Architecture Approval** - RHOAI Architect team approval of feature architecture
-- **Architecture Documentation** - Document the feature in the architecture diagrams in the [ODH operator design document](https://github.com/opendatahub-io/opendatahub-operator/blob/main/docs/DESIGN.md).
+- **Architecture Documentation** - Document the feature in the architecture diagrams. **Official feature architecture-diagram destination pending maintainer confirmation.**
 - **Ownership Agreement** - Clear agreement between feature owners and contributors on work division
 
 ---
@@ -236,7 +236,7 @@ Dev Preview is a standalone offering that follows [Red Hat's Dev Preview](https:
 
 <h3 id="technical-requirements-dev-preview">Technical Requirements</h3>
 - **Multi-Architecture Support** *(Optional)* - Support for ODH/RHOAI architectures preferred but not required
-- **FIPS Exception** - Obtain a Designed for FIPS exception if the requirements cannot be met. **Public reference pending.**
+- **FIPS Exception** - Obtain a Designed for FIPS exception if the requirements cannot be met. **Public reference for the exception process pending maintainer confirmation.**
 
 See the [Dev Preview checklist summary](#for-dev-preview-components) for the pending confirmation on RHOAI Konflux onboarding and build integration.
 
